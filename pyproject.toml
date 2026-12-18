@@ -1,0 +1,11 @@
+[project]
+name = "scholerimdub-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "python-dotenv>=1.2.4",
+    "slack-bolt>=1.31.2",
+    "uvicorn>=0.58.0",
+]
