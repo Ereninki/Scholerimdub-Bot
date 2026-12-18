@@ -45,6 +45,33 @@ def show_time(ack, say, command):
         json_response["minute"] = "0" + str(json_response["minute"])
     say(f"the hour in *{str(command["text"]).strip()}* is *{json_response["hour"]}:{json_response["minute"]}!!*")
 
+@app.command("/your-information")
+def users_information(ack, respond, command, client):
+    ack()
+
+    users_information = client.users_info(user=command.get("user_id"))
+    user = users_information.get("user", {})
+    profile = user.get("profile", {})
+
+    users_real_name = user.get("real_name")
+    display_name = profile.get("display_name")
+    timezone = user.get("tz")
+    title = profile.get("status_text")
+
+    if title == None:
+        title = "*No status text*"
+
+    if timezone == None:
+        timezone = "*Doesnt say*"
+
+    if display_name == None:
+        display_name = "*Doesnt say*"
+
+    if users_real_name == None:
+        users_real_name = "*Doesnt say*"
+
+    respond(f"Haii!! :hii:\nYou: *<@{command.get("user_id")}>*\nYour Slack ID: *{command.get("user_id")}*\nYour name: *{users_real_name}*\nYour display name: *{display_name}*\nYour timezone: *{timezone}*\nUser's status text: *{title}* {profile.get("status_emoji")}")
+
 if __name__ == "__main__":
     handler = SocketModeHandler(app, os.getenv("BOT_APP_TOKEN"))
     handler.start()
