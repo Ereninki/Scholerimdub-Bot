@@ -30,4 +30,4 @@ You can type the command /wanna-see-the-time, enter your region for me its **Eur
 ![image](https://cdn.hackclub.com/01a28b7d-e147-7c48-9ff7-11bf1b9da2ba/Screenshot%202026-12-19%20023003.png)
 
 You can type command /your-information and you can see your accouns information!!
-![image](https://cdn.hackclub.com/01a28b7c-c3e3-7e0a-bebc-bc9b449400d3/Screenshot%202026-12-19%20022655.png)
+![image](https://cdn.hackclub.com/01a28b81-9697-716d-8f4c-20c3dd2bfc28/Screenshot%202026-12-19%20023407.png)
